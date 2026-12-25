@@ -1,0 +1,143 @@
+{
+  "risk_unit": 250.0,
+  "instruments": {
+    "NQ": {
+      "source": "data/nq_5m.csv",
+      "sessions": 50,
+      "atr5_median_points": 43.12,
+      "atr5_p10_points": 27.21,
+      "atr5_p90_points": 83.27,
+      "contracts": {
+        "NQ": [
+          {
+            "multiple": 1.0,
+            "stop_points": 43.12,
+            "stop_ticks": 172,
+            "risk_per_contract": 874.82,
+            "contracts_at_risk_unit": 0
+          },
+          {
+            "multiple": 1.5,
+            "stop_points": 64.67,
+            "stop_ticks": 258,
+            "risk_per_contract": 1305.98,
+            "contracts_at_risk_unit": 0
+          },
+          {
+            "multiple": 2.0,
+            "stop_points": 86.23,
+            "stop_ticks": 344,
+            "risk_per_contract": 1737.14,
+            "contracts_at_risk_unit": 0
+          },
+          {
+            "multiple": 3.0,
+            "stop_points": 129.35,
+            "stop_ticks": 517,
+            "risk_per_contract": 2599.46,
+            "contracts_at_risk_unit": 0
+          }
+        ],
+        "MNQ": [
+          {
+            "multiple": 1.0,
+            "stop_points": 43.12,
+            "stop_ticks": 172,
+            "risk_per_contract": 89.73,
+            "contracts_at_risk_unit": 2
+          },
+          {
+            "multiple": 1.5,
+            "stop_points": 64.67,
+            "stop_ticks": 258,
+            "risk_per_contract": 132.85,
+            "contracts_at_risk_unit": 1
+          },
+          {
+            "multiple": 2.0,
+            "stop_points": 86.23,
+            "stop_ticks": 344,
+            "risk_per_contract": 175.96,
+            "contracts_at_risk_unit": 1
+          },
+          {
+            "multiple": 3.0,
+            "stop_points": 129.35,
+            "stop_ticks": 517,
+            "risk_per_contract": 262.2,
+            "contracts_at_risk_unit": 0
+          }
+        ]
+      }
+    },
+    "MGC": {
+      "source": "data/mgc_5m.csv",
+      "sessions": 50,
+      "atr5_median_points": 3.5,
+      "atr5_p10_points": 2.55,
+      "atr5_p90_points": 6.68,
+      "contracts": {
+        "GC": [
+          {
+            "multiple": 1.0,
+            "stop_points": 3.5,
+            "stop_ticks": 34,
+            "risk_per_contract": 372.5,
+            "contracts_at_risk_unit": 0
+          },
+          {
+            "multiple": 1.5,
+            "stop_points": 5.25,
+            "stop_ticks": 52,
+            "risk_per_contract": 547.5,
+            "contracts_at_risk_unit": 0
+          },
+          {
+            "multiple": 2.0,
+            "stop_points": 7.0,
+            "stop_ticks": 69,
+            "risk_per_contract": 722.5,
+            "contracts_at_risk_unit": 0
+          },
+          {
+            "multiple": 3.0,
+            "stop_points": 10.5,
+            "stop_ticks": 104,
+            "risk_per_contract": 1072.49,
+            "contracts_at_risk_unit": 0
+          }
+        ],
+        "MGC": [
+          {
+            "multiple": 1.0,
+            "stop_points": 3.5,
+            "stop_ticks": 34,
+            "risk_per_contract": 39.5,
+            "contracts_at_risk_unit": 6
+          },
+          {
+            "multiple": 1.5,
+            "stop_points": 5.25,
+            "stop_ticks": 52,
+            "risk_per_contract": 57.0,
+            "contracts_at_risk_unit": 4
+          },
+          {
+            "multiple": 2.0,
+            "stop_points": 7.0,
+            "stop_ticks": 69,
+            "risk_per_contract": 74.5,
+            "contracts_at_risk_unit": 3
+          },
+          {
+            "multiple": 3.0,
+            "stop_points": 10.5,
+            "stop_ticks": 104,
+            "risk_per_contract": 109.5,
+            "contracts_at_risk_unit": 2
+          }
+        ]
+      }
+    }
+  }
+}
